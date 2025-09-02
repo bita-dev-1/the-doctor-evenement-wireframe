@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>مراجعة الفعاليات - وايرفريم المدير</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <a href="index.html" class="logo">[شعار المدير]</a>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="admin-dashboard.html"><span>📊</span><span>نظرة عامة</span></a></li>
+                    <li><a href="admin-review.html" class="active"><span>🔍</span><span>مراجعة الفعاليات</span></a></li>
+                    <li><a href="admin-manage-organizers.html"><span>👥</span><span>إدارة المنظمين</span></a></li>
+                    <li><a href="admin-audit-log.html"><span>🛡️</span><span>سجل التدقيق</span></a></li>
+                </ul>
+            </nav>
+            <div class="logout-link">
+                <nav class="sidebar-nav">
+                    <ul>
+                        <li><a href="login.html"><span>🚪</span><span>تسجيل الخروج</span></a></li>
+                    </ul>
+                </nav>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-header">
+                <h1>مراجعة الفعالية</h1>
+            </div>
+            
+            <div class="component">
+                <h3>مراجعة فعالية: "ورشة عمل الجراحة بالمنظار"</h3>
+                <div class="placeholder" style="height: 300px;">[عرض صفحة تفاصيل الفعالية كما سيراها الزائر]</div>
+                <div style="margin-top:20px; text-align:center; border-top: 1px solid var(--border-color); padding-top: 20px;">
+                    <a href="#" class="btn" style="background-color: var(--status-green); color: white;">موافقة ونشر</a>
+                    <!-- هذا الزر سيستهدف النافذة المنبثقة -->
+                    <a href="#rejection-modal" class="btn" style="background-color: var(--status-red); color: white; margin-right: 10px;">رفض مع إبداء السبب</a>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- النافذة المنبثقة (Modal) -->
+    <div id="rejection-modal" class="modal-overlay">
+        <div class="modal-content">
+            <h3>سبب رفض الفعالية</h3>
+            <div class="form-group">
+                <label for="rejection-reason">يرجى تقديم سبب واضح للمنظم (إجباري):</label>
+                <textarea id="rejection-reason" rows="4" placeholder="مثال: يرجى تحميل ملصق للفعالية بجودة أعلى."></textarea>
+            </div>
+            <div class="modal-actions">
+                <!-- رابط الإلغاء يعيدنا إلى URL بدون #hash لإخفاء النافذة -->
+                <a href="#" class="btn btn-secondary">إلغاء</a>
+                <a href="#" class="btn btn-primary" style="background-color: var(--status-red);">تأكيد الرفض</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

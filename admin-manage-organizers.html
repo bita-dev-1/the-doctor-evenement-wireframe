@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>إدارة المنظمين - وايرفريم المدير</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <a href="index.html" class="logo">[شعار المدير]</a>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="admin-dashboard.html"><span>📊</span><span>نظرة عامة</span></a></li>
+                    <li><a href="admin-review.html"><span>🔍</span><span>مراجعة الفعاليات</span></a></li>
+                    <li><a href="admin-manage-organizers.html" class="active"><span>👥</span><span>إدارة المنظمين</span></a></li>
+                    <li><a href="admin-audit-log.html"><span>🛡️</span><span>سجل التدقيق</span></a></li>
+                </ul>
+            </nav>
+            <div class="logout-link">
+                <nav class="sidebar-nav">
+                    <ul>
+                        <li><a href="login.html"><span>🚪</span><span>تسجيل الخروج</span></a></li>
+                    </ul>
+                </nav>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-header">
+                <h1>إدارة المنظمين</h1>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>اسم المنظمة</th>
+                            <th>البريد الإلكتروني</th>
+                            <th>الحالة</th>
+                            <th>إجراءات</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>الجمعية الجزائرية لطب القلب</td>
+                            <td>contact@cardiologie.dz</td>
+                            <td><span class="status-badge status-approved">موافق عليه</span></td>
+                            <td class="action-links"><a href="#" style="color: var(--status-red);">تعطيل الحساب</a></td>
+                        </tr>
+                        <tr>
+                            <td>مخبر فارما ميديكا</td>
+                            <td>contact@pharma-medica.dz</td>
+                            <td><span class="status-badge status-pending">بانتظار الموافقة</span></td>
+                            <td class="action-links"><a href="#">موافقة</a> <a href="#" style="color: var(--status-red);">رفض</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

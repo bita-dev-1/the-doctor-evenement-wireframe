@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>الملف الشخصي - وايرفريم المنظم</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <a href="index.html" class="logo">[شعار المنصة]</a>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="organizer-dashboard.html"><span>📊</span><span>نظرة عامة</span></a></li>
+                    <li><a href="organizer-my-events.html"><span>🗓️</span><span>فعالياتي</span></a></li>
+                    <li><a href="organizer-financials.html"><span>💰</span><span>التقارير المالية</span></a></li>
+                    <li><a href="organizer-profile.html" class="active"><span>👤</span><span>الملف الشخصي</span></a></li>
+                </ul>
+            </nav>
+            <div class="logout-link">
+                <nav class="sidebar-nav">
+                    <ul>
+                        <li><a href="login.html"><span>🚪</span><span>تسجيل الخروج</span></a></li>
+                    </ul>
+                </nav>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-header">
+                <h1>الملف الشخصي</h1>
+            </div>
+
+            <div class="component">
+                <h2>معلومات الحساب</h2>
+                <div class="form-group">
+                    <label>اسم الجهة المنظمة:</label>
+                    <input type="text" value="الجمعية الجزائرية لطب القلب">
+                </div>
+                <div class="form-group">
+                    <label>البريد الإلكتروني:</label>
+                    <input type="email" value="contact@cardiologie.dz" disabled style="background-color: #f0f0f0;">
+                </div>
+            </div>
+            
+            <div class="component">
+                <h2>تغيير كلمة المرور</h2>
+                <div class="form-group">
+                    <label>كلمة المرور الحالية:</label>
+                    <input type="password">
+                </div>
+                <div class="form-group">
+                    <label>كلمة المرور الجديدة:</label>
+                    <input type="password">
+                </div>
+                <div class="form-group">
+                    <label>تأكيد كلمة المرور الجديدة:</label>
+                    <input type="password">
+                </div>
+            </div>
+            
+            <a href="#" class="btn btn-primary">حفظ التغييرات</a>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>التقارير المالية - وايرفريم المنظم</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <a href="index.html" class="logo">[شعار المنصة]</a>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="organizer-dashboard.html"><span>📊</span><span>نظرة عامة</span></a></li>
+                    <li><a href="organizer-my-events.html"><span>🗓️</span><span>فعالياتي</span></a></li>
+                    <li><a href="organizer-financials.html" class="active"><span>💰</span><span>التقارير المالية</span></a></li>
+                    <li><a href="organizer-profile.html"><span>👤</span><span>الملف الشخصي</span></a></li>
+                </ul>
+            </nav>
+            <div class="logout-link">
+                <nav class="sidebar-nav">
+                    <ul>
+                        <li><a href="login.html"><span>🚪</span><span>تسجيل الخروج</span></a></li>
+                    </ul>
+                </nav>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-header">
+                <h1>التقارير المالية</h1>
+                <a href="#" class="btn btn-primary">تصدير التقرير</a>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>الفعالية</th>
+                            <th>إجمالي الإيرادات</th>
+                            <th>رسوم المنصة</th>
+                            <th>صافي الأرباح</th>
+                            <th>حالة الدفع</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>المؤتمر السنوي لطب القلب</td>
+                            <td>3,500,000 دج</td>
+                            <td>350,000 دج</td>
+                            <td>3,150,000 دج</td>
+                            <td><span class="status-badge status-approved">مدفوع</span></td>
+                        </tr>
+                        <tr>
+                            <td>ورشة عمل الجراحة بالمنظار</td>
+                            <td>450,000 دج</td>
+                            <td>45,000 دج</td>
+                            <td>405,000 دج</td>
+                            <td><span class="status-badge status-pending">قيد المعالجة</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

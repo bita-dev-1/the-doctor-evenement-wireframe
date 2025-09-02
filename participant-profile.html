@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>ملفي الشخصي - وايرفريم المشارك</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="main-nav">
+        <div class="logo">[شعار المنصة]</div>
+        <div>
+            <a href="index.html">الرئيسية</a>
+            <a href="events-list.html">كل الفعاليات</a>
+            <a href="participant-profile.html" class="active">ملفي الشخصي</a>
+        </div>
+    </nav>
+    <div class="container">
+        <div class="wireframe-page">
+            <h2 class="page-title">ملفي الشخصي</h2>
+            <div class="component" data-label="معلومات الحساب">
+                <p><strong>الاسم:</strong> د. أحمد محمود</p>
+                <p><strong>البريد الإلكتروني:</strong> ahmed.m@example.com</p>
+            </div>
+            
+            <div class="component" data-label="فعالياتي">
+                <!-- يمكن أن تكون هذه على شكل تبويبات (Tabs) -->
+                <h3 class="section-title">الفعاليات القادمة</h3>
+                <table>
+                    <thead><tr><th>الفعالية</th><th>التاريخ</th><th>المكان</th><th>الإجراء</th></tr></thead>
+                    <tbody>
+                        <tr>
+                            <td>ورشة عمل الجراحة بالمنظار</td>
+                            <td>15 نوفمبر 2024</td>
+                            <td>وهران</td>
+                            <td><a href="event-details.html">عرض التفاصيل</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3 class="section-title">الفعاليات السابقة</h3>
+                <table>
+                    <thead><tr><th>الفعالية</th><th>التاريخ</th><th>المكان</th><th>الإجراء</th></tr></thead>
+                    <tbody>
+                        <tr>
+                            <td>المؤتمر السنوي لطب القلب</td>
+                            <td>25 أكتوبر 2024</td>
+                            <td>الجزائر العاصمة</td>
+                            <td><a href="#" class="button" style="background-color: var(--primary-green); color: white;">تحميل الشهادة</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

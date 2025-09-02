@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - إضافة فعالية جديدة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <a href="index.html" class="logo">[شعار المنصة]</a>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="organizer-dashboard.html"><span>📊</span><span>نظرة عامة</span></a></li>
+                    <li><a href="organizer-my-events.html" class="active"><span>🗓️</span><span>فعالياتي</span></a></li>
+                    <li><a href="organizer-profile.html"><span>👤</span><span>الملف الشخصي</span></a></li>
+                </ul>
+            </nav>
+            <div class="logout-link"><nav class="sidebar-nav"><ul><li><a href="login.html"><span>🚪</span><span>تسجيل الخروج</span></a></li></ul></nav></div>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-header">
+                <h1>إضافة فعالية جديدة</h1>
+            </div>
+            <div class="wizard-container">
+                <div class="wizard-steps">
+                    <div class="step active"><div class="circle">1</div>المعلومات الأساسية</div>
+                    <div class="step"><div class="circle">2</div>التفاصيل الإضافية</div>
+                    <div class="step"><div class="circle">3</div>البرنامج والمتحدثون</div>
+                    <div class="step"><div class="circle">4</div>إعدادات التسجيل</div>
+                    <div class="step"><div class="circle">5</div>المراجعة</div>
+                </div>
+
+                <form action="#">
+                    <!-- الخطوة 1: المعلومات الأساسية -->
+                    <div id="step1" class="form-section" style="margin-top:0; border-top:0; padding-top:0;">
+                        <h2>الخطوة 1: المعلومات الأساسية</h2>
+                        <div class="form-group"><label for="event-name">اسم الفعالية</label><input type="text" id="event-name" placeholder="مثال: المؤتمر السنوي لطب القلب"></div>
+                        <div class="form-group"><label for="event-category">فئة الفعالية</label>
+                            <select id="event-category">
+                                <option>مؤتمر سنوي</option><option>ورشة تكوينية</option><option>يوم علمي</option><option>معرض طبي</option>
+                            </select>
+                        </div>
+                        <div class="form-group"><label for="event-poster">الملصق الرسمي للفعالية</label><input type="file" id="event-poster"></div>
+                        <div class="form-group"><label for="event-specialty">التخصص الطبي (اختر بالضغط على Ctrl)</label>
+                            <select id="event-specialty" multiple>
+                                <option>طب القلب</option><option>طب الأطفال</option><option>جراحة الأعصاب</option><option>طب الأسنان</option>
+                            </select>
+                        </div>
+                        <div class="form-group"><label for="event-description">وصف كامل للفعالية</label><textarea id="event-description" rows="6" placeholder="اشرح أهداف الفعالية، محاورها، والجمهور المستهدف..."></textarea></div>
+                        <hr>
+                        <h4>الزمان والمكان</h4>
+                        <div class="form-grid-2col">
+                            <div class="form-group"><label for="event-date-start">تاريخ البدء</label><input type="date" id="event-date-start"></div>
+                            <div class="form-group"><label for="event-date-end">تاريخ الانتهاء</label><input type="date" id="event-date-end"></div>
+                        </div>
+                        <div class="form-grid-2col">
+                            <div class="form-group"><label for="event-city">المدينة</label><input type="text" id="event-city" placeholder="مثال: الجزائر العاصمة"></div>
+                            <div class="form-group"><label for="event-venue">مكان الانعقاد</label><input type="text" id="event-venue" placeholder="مثال: المركز الدولي للمؤتمرات"></div>
+                        </div>
+                         <div class="wizard-nav"><a href="#step2" class="btn btn-primary">التالي</a></div>
+                    </div>
+
+                    <!-- الخطوة 2: التفاصيل الإضافية -->
+                    <div id="step2" class="form-section">
+                        <h2>الخطوة 2: التفاصيل الإضافية</h2>
+                        <h4>معلومات التواصل والروابط</h4>
+                        <div class="form-grid-2col">
+                            <div class="form-group"><label for="event-contact-email">البريد الإلكتروني للاستفسارات</label><input type="email" id="event-contact-email"></div>
+                            <div class="form-group"><label for="event-contact-phone">رقم الهاتف للاستفسارات</label><input type="tel" id="event-contact-phone"></div>
+                        </div>
+                        <div class="form-group"><label for="event-website">الموقع الإلكتروني للفعالية (إن وجد)</label><input type="url" id="event-website"></div>
+                        <hr>
+                        <h4>الرعاة والشركاء</h4>
+                        <div class="form-group"><label for="event-sponsors">شعارات الرعاة</label><input type="file" id="event-sponsors" multiple></div>
+                        <div class="sponsors-preview"><div class="sponsor-logo">شعار 1</div><div class="sponsor-logo">شعار 2</div></div>
+                        <div class="wizard-nav"><a href="#step1" class="btn btn-secondary">السابق</a><a href="#step3" class="btn btn-primary">التالي</a></div>
+                    </div>
+
+                    <!-- الخطوة 3: البرنامج والمتحدثون -->
+                    <div id="step3" class="form-section">
+                        <h2>الخطوة 3: البرنامج والمتحدثون</h2>
+                        <h4>إدارة المتحدثين</h4>
+                        <div class="speaker-entry-card">
+                            <div class="speaker-photo-upload"><span>+</span><small>رفع صورة</small></div>
+                            <div class="speaker-details">
+                                <div class="form-group"><label>اسم المتحدث</label><input type="text" placeholder="مثال: د. أحمد محمود"></div>
+                                <div class="form-group" style="margin-bottom:0;"><label>اللقب/الوظيفة</label><input type="text" placeholder="مثال: رئيس قسم القلب"></div>
+                            </div>
+                            <a href="#" class="dynamic-row-delete">[حذف]</a>
+                        </div>
+                        <button type="button" class="btn btn-secondary" style="margin-top: 10px;">+ إضافة متحدث جديد</button>
+                        <hr style="margin: 30px 0;">
+                        <h4>إدارة البرنامج (Agenda)</h4>
+                        <div class="dynamic-row">
+                             <input type="text" placeholder="الوقت (09:00 - 10:00)"><input type="text" placeholder="عنوان الجلسة"><input type="text" placeholder="اسم المتحدث"><a href="#">[حذف]</a>
+                        </div>
+                        <button type="button" class="btn btn-secondary" style="margin-top: 10px;">+ إضافة جلسة جديدة</button>
+                        <div class="wizard-nav"><a href="#step2" class="btn btn-secondary">السابق</a><a href="#step4" class="btn btn-primary">التالي</a></div>
+                    </div>
+
+                    <!-- الخطوة 4: إعدادات التسجيل -->
+                    <div id="step4" class="form-section">
+                        <h2>الخطوة 4: إعدادات التسجيل</h2>
+                        <h4>1. طريقة التسجيل</h4>
+                        <div class="form-group">
+                            <label><input type="radio" name="registration_type" value="internal" checked> **باستخدام النموذج المدمج للمنصة** (موصى به)</label>
+                        </div>
+                        <div class="form-group">
+                            <label><input type="radio" name="registration_type" value="external"> **بتوجيههم إلى رابط تسجيل خارجي**</label>
+                        </div>
+                        <hr>
+                        <div id="internal-registration-details">
+                            <h4>2. منشئ النماذج (اختر المعلومات التي تحتاجها من المشاركين)</h4>
+                            <div class="choice-box">
+                                <label><input type="checkbox" checked disabled> الاسم الكامل</label><br>
+                                <label><input type="checkbox" checked disabled> البريد الإلكتروني</label><br>
+                                <label><input type="checkbox" checked> التخصص الطبي</label><br>
+                                <label><input type="checkbox"> رقم الهاتف</label><br>
+                                <label><input type="checkbox"> مكان العمل</label>
+                            </div>
+                            <h4 style="margin-top: 30px;">3. سعة الحضور</h4>
+                            <div class="form-group">
+                                <label for="event-capacity">عدد المقاعد المتاحة</label>
+                                <input type="number" id="event-capacity" placeholder="اتركه فارغًا لعدد غير محدود">
+                            </div>
+                            <h4 style="margin-top: 30px;">4. رسوم التسجيل</h4>
+                             <div class="dynamic-row">
+                                 <input type="text" placeholder="الفئة (مثال: طبيب مختص)">
+                                 <input type="number" placeholder="السعر (دج)">
+                                 <a href="#">[حذف]</a>
+                             </div>
+                             <button type="button" class="btn btn-secondary" style="margin-top: 10px;">+ إضافة فئة</button>
+                        </div>
+                        <div class="wizard-nav"><a href="#step3" class="btn btn-secondary">السابق</a><a href="#step5" class="btn btn-primary">التالي</a></div>
+                    </div>
+
+                    <!-- الخطوة 5: المراجعة والنشر -->
+                    <div id="step5" class="form-section">
+                        <h2>الخطوة 5: المراجعة والنشر</h2>
+                        <p>يرجى مراجعة جميع التفاصيل قبل الإرسال. ستظهر هذه المعلومات للزوار.</p>
+                        <div class="review-summary">
+                            <p><strong>اسم الفعالية:</strong> المؤتمر السنوي لطب القلب</p>
+                            <p><strong>التخصص:</strong> طب القلب</p>
+                            <p><strong>التاريخ:</strong> 25 أكتوبر 2024 - 27 أكتوبر 2024</p>
+                            <p><strong>عدد المقاعد:</strong> 500</p>
+                            <p><strong>الرسوم:</strong> طبيب مختص (10000 دج)</p>
+                        </div>
+                        <div class="review-note">
+                            <strong>ملاحظة هامة:</strong> سيتم إرسال فعاليتك إلى فريق الإدارة للمراجعة والموافقة عليها قبل نشرها على الموقع.
+                        </div>
+                        <div class="wizard-nav"><a href="#step4" class="btn btn-secondary">السابق</a><button type="submit" class="btn btn-primary">إرسال للمراجعة</button></div>
+                    </div>
+
+                </form>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

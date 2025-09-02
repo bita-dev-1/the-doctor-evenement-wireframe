@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale-1.0">
+    <title>Wireframe - لوحة تحكم المنظم</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <a href="index.html" class="logo">[شعار المنصة]</a>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="organizer-dashboard.html" class="active"><span>📊</span><span>نظرة عامة</span></a></li>
+                    <li><a href="organizer-my-events.html"><span>🗓️</span><span>فعالياتي</span></a></li>
+                    <li><a href="organizer-financials.html"><span>💰</span><span>التقارير المالية</span></a></li>
+                    <li><a href="organizer-profile.html"><span>👤</span><span>الملف الشخصي</span></a></li>
+                </ul>
+            </nav>
+            <div class="logout-link">
+                 <nav class="sidebar-nav">
+                    <ul>
+                        <li><a href="login.html"><span>🚪</span><span>تسجيل الخروج</span></a></li>
+                    </ul>
+                 </nav>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-header">
+                <h1>نظرة عامة</h1>
+                <a href="organizer-add-event.html" class="btn btn-primary">+ أضف فعالية جديدة</a>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <p>إجمالي المسجلين</p>
+                    <h2>1,234</h2>
+                </div>
+                <div class="stat-card">
+                    <p>الأرباح المحققة</p>
+                    <h2>5,678 دج</h2>
+                </div>
+                <div class="stat-card">
+                    <p>الفعاليات النشطة</p>
+                    <h2>5</h2>
+                </div>
+            </div>
+
+            <div class="component">
+                <h2>نمو التسجيلات (آخر 7 أيام)</h2>
+                <div class="placeholder" style="height: 250px;">[رسم بياني خطي]</div>
+            </div>
+
+            <div class="component">
+                 <h2>آخر المسجلين</h2>
+                 <div class="table-container" style="padding:0;">
+                     <table>
+                         <thead><tr><th>الاسم</th><th>الفعالية</th><th>التاريخ</th></tr></thead>
+                         <tbody>
+                             <tr><td>أحمد محمود</td><td>المؤتمر السنوي لطب القلب</td><td>2024-10-28</td></tr>
+                             <tr><td>فاطمة الزهراء</td><td>ورشة عمل الجراحة</td><td>2024-10-27</td></tr>
+                         </tbody>
+                     </table>
+                 </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

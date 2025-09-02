@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale-1.0">
+    <title>Wireframe - فعالياتي</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <a href="index.html" class="logo">[شعار المنصة]</a>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="organizer-dashboard.html"><span>📊</span><span>نظرة عامة</span></a></li>
+                    <li><a href="organizer-my-events.html" class="active"><span>🗓️</span><span>فعالياتي</span></a></li>
+                    <li><a href="organizer-financials.html"><span>💰</span><span>التقارير المالية</span></a></li>
+                    <li><a href="organizer-profile.html"><span>👤</span><span>الملف الشخصي</span></a></li>
+                </ul>
+            </nav>
+            <div class="logout-link"><nav class="sidebar-nav"><ul><li><a href="login.html"><span>🚪</span><span>تسجيل الخروج</span></a></li></ul></nav></div>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-header">
+                <h1>فعالياتي</h1>
+                <a href="organizer-add-event.html" class="btn btn-primary">+ أضف فعالية جديدة</a>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>اسم الفعالية</th>
+                            <th>التاريخ</th>
+                            <th>عدد المسجلين</th>
+                            <th>الحالة</th>
+                            <th>إجراءات</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>المؤتمر السنوي لطب القلب</td>
+                            <td>25 أكتوبر 2024</td>
+                            <td>350</td>
+                            <td><span class="status-badge status-approved">موافق عليه</span></td>
+                            <td class="action-links"><a href="#">تعديل</a><a href="organizer-manage-registrations.html">عرض المسجلين</a></td>
+                        </tr>
+                        <tr>
+                            <td>ورشة عمل الجراحة بالمنظار</td>
+                            <td>15 نوفمبر 2024</td>
+                            <td>45</td>
+                            <td><span class="status-badge status-pending">بانتظار المراجعة</span></td>
+                            <td class="action-links"><a href="#">تعديل</a><a href="#">حذف</a></td>
+                        </tr>
+                        <tr>
+                            <td>يوم علمي حول السكري</td>
+                            <td>30 سبتمبر 2024</td>
+                            <td>0</td>
+                            <td><span class="status-badge status-rejected">مرفوض</span></td>
+                            <td class="action-links"><a href="#">تعديل</a><a href="#">عرض السبب</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

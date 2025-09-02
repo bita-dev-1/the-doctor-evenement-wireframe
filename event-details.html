@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - تفاصيل الفعالية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- نفس الإعدادات العامة من الصفحة الرئيسية --- */
+        :root {
+            --border-color: #d1d5db;
+            --bg-light: #f9fafb;
+            --text-color: #374151;
+            --header-color: #1f2937;
+            --primary-blue: #3b82f6;
+            --primary-blue-hover: #2563eb;
+            --secondary-gray: #6b7280;
+        }
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: #f0f2f5;
+            color: var(--text-color);
+            margin: 0; padding: 0; line-height: 1.7;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .btn { display: inline-block; padding: 12px 24px; border-radius: 6px; text-decoration: none; font-weight: 700; text-align: center; border: 2px solid transparent; transition: all 0.2s ease-in-out; }
+        .btn-primary { background-color: var(--primary-blue); color: white; }
+        .btn-primary:hover { background-color: var(--primary-blue-hover); }
+
+        /* --- الهيدر والفوتر --- */
+        .main-header { background-color: white; padding: 15px 0; border-bottom: 1px solid var(--border-color); }
+        .main-header .container { display: flex; justify-content: space-between; align-items: center; }
+        .main-header .logo { font-size: 1.75rem; font-weight: 700; color: var(--header-color); }
+        .main-header nav a { color: var(--text-color); text-decoration: none; margin: 0 15px; }
+        .main-footer { background-color: var(--header-color); color: #d1d5db; padding: 50px 0; }
+        .footer-bottom { text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid #4b5563; }
+        
+        /* --- بنية الصفحة --- */
+        .breadcrumbs { background-color: white; padding: 15px 0; border-bottom: 1px solid var(--border-color); }
+        .breadcrumbs a { text-decoration: none; color: var(--primary-blue); }
+        .page-content { padding: 40px 0; }
+        .two-column-layout { display: flex; flex-wrap: wrap; gap: 30px; align-items: flex-start; }
+        .main-content { flex: 3; min-width: 300px; }
+        .sidebar { flex: 1; min-width: 280px; position: sticky; top: 20px; }
+
+        /* --- مكونات المحتوى الرئيسي --- */
+        .content-section {
+            background-color: white; border: 1px solid var(--border-color); border-radius: 8px;
+            padding: 25px; margin-bottom: 25px;
+        }
+        .content-section h2 { font-size: 1.75rem; margin-top: 0; margin-bottom: 20px; border-bottom: 1px solid var(--border-color); padding-bottom: 15px; }
+        .placeholder { background-color: var(--bg-light); text-align: center; padding: 40px; border: 1px solid var(--border-color); color: #9ca3af; font-style: italic; border-radius: 6px; display: flex; align-items: center; justify-content: center; }
+        
+        /* --- مكونات الشريط الجانبي --- */
+        .info-widget {
+            background-color: white; border: 1px solid var(--border-color); border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .info-widget .widget-header { padding: 15px 20px; border-bottom: 1px solid var(--border-color); }
+        .info-widget .widget-header h3 { margin: 0; font-size: 1.2rem; }
+        .info-widget .widget-content { padding: 20px; }
+        .info-list li { list-style: none; display: flex; gap: 15px; align-items: flex-start; margin-bottom: 15px; }
+        .info-list .icon { color: var(--primary-blue); }
+        .fee-list li { display: flex; justify-content: space-between; margin-bottom: 10px; }
+        .fee-list strong { color: var(--header-color); }
+
+        /* --- تنسيقات النافذة المنبثقة (Modal) --- */
+        .modal-overlay {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.6); display: flex; align-items: center; justify-content: center;
+            z-index: 2000; visibility: hidden; opacity: 0;
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+        }
+        .modal-overlay:target { visibility: visible; opacity: 1; }
+        .modal-content {
+            background: white; padding: 30px; border-radius: 8px;
+            width: 100%; max-width: 500px; transform: scale(0.9);
+            transition: transform 0.3s ease; text-align: center;
+        }
+        .modal-overlay:target .modal-content { transform: scale(1); }
+        .modal-content h3 { margin-top: 0; }
+        .modal-actions { margin-top: 20px; display: flex; justify-content: center; gap: 10px; }
+
+        /* --- تنسيقات قسم الرعاة --- */
+        .sponsors-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: center;
+            justify-content: center;
+        }
+        .sponsor-logo-placeholder {
+            padding: 20px 30px;
+            border: 1px dashed var(--border-color);
+            background-color: var(--bg-light);
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">[شعار المنصة]</a>
+            <nav><a href="index.html">العودة للرئيسية</a></nav>
+        </div>
+    </header>
+
+    <div class="breadcrumbs">
+        <div class="container">
+            <a href="index.html">الرئيسية</a> > <a href="events-list.html">مؤتمرات سنوية</a> > <strong>المؤتمر السنوي لطب القلب</strong>
+        </div>
+    </div>
+
+    <div class="page-content">
+        <div class="container">
+            <div class="two-column-layout">
+                <!-- ======================== المحتوى الرئيسي: تفاصيل الفعالية ======================== -->
+                <main class="main-content">
+                    <div class="content-section">
+                        <div class="placeholder" style="height: 300px;">[صورة الملصق الرسمي للفعالية]</div>
+                        <h1 style="font-size: 2.25rem; margin-top: 20px;">المؤتمر السنوي لطب القلب</h1>
+                    </div>
+                    
+                    <div class="content-section">
+                        <h2>الوصف الكامل</h2>
+                        <p>[فقرات نصية تفصيلية تشرح أهداف المؤتمر، محاوره الرئيسية، والجمهور المستهدف. يجب أن يكون هذا النص غنياً بالمعلومات ومقنعاً للمشارك المحتمل...]</p>
+                    </div>
+                    
+                    <div class="content-section">
+                        <h2>البرنامج (Agenda)</h2>
+                        <div class="placeholder" style="height: 200px;">[جدول زمني أنيق وواضح. كل سطر يمثل جلسة، مع أعمدة للتوقيت، عنوان المحاضرة، واسم المحاضر القابل للنقر لعرض سيرته الذاتية.]</div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>قائمة المتحدثين (Speakers)</h2>
+                        <div class="placeholder" style="height: 150px;">[قسم جذاب بصرياً يعرض صور المتحدثين في دوائر، مع أسمائهم وألقابهم العلمية تحت كل صورة.]</div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>الرعاة والشركاء</h2>
+                        <div class="sponsors-grid">
+                            <div class="sponsor-logo-placeholder">[شعار الراعي 1]</div>
+                            <div class="sponsor-logo-placeholder">[شعار الراعي 2]</div>
+                            <div class="sponsor-logo-placeholder">[شعار الراعي 3]</div>
+                        </div>
+                    </div>
+                </main>
+
+                <!-- ======================== الشريط الجانبي: معلومات سريعة وإجراءات ======================== -->
+                <aside class="sidebar">
+                    <div class="info-widget">
+                        <div class="widget-content" style="padding-bottom: 0;">
+                            <!-- مثال على زر التسجيل عبر المنصة -->
+                            <a href="#" class="btn btn-primary" style="width: 100%; padding: 15px;">سجل الآن (عبر المنصة)</a>
+                            <!-- مثال على زر التسجيل عبر رابط خارجي، يفتح النافذة المنبثقة -->
+                            <a href="#external-link-modal" class="btn btn-primary" style="width: 100%; padding: 15px; margin-top: 10px; background-color: var(--secondary-gray);">سجل الآن (رابط خارجي)</a>
+                            
+                            <a href="#" class="btn" style="width: 100%; margin-top: 10px; color: var(--secondary-gray); background: var(--bg-light);">[أيقونة] أضف إلى رزنامتك</a>
+                        </div>
+                        <div class="widget-content">
+                            <ul class="info-list" style="padding: 0;">
+                                <li>
+                                    <span class="icon">📅</span>
+                                    <div><strong>التاريخ والوقت:</strong><br>25 - 27 أكتوبر 2024</div>
+                                </li>
+                                <li>
+                                    <span class="icon">📍</span>
+                                    <div><strong>المكان:</strong><br>المركز الدولي للمؤتمرات، الجزائر العاصمة</div>
+                                </li>
+                            </ul>
+                             <div class="placeholder" style="height: 150px;">[خريطة تفاعلية صغيرة (Google Maps)]</div>
+                        </div>
+                    </div>
+
+                    <div class="info-widget">
+                         <div class="widget-header"><h3>رسوم التسجيل</h3></div>
+                         <div class="widget-content">
+                             <ul class="fee-list" style="padding: 0;">
+                                 <li><span>طبيب مختص</span> <strong>10,000 دج</strong></li>
+                                 <li><span>طبيب مقيم</span> <strong>6,000 دج</strong></li>
+                                 <li><span>طالب</span> <strong>4,000 دج</strong></li>
+                             </ul>
+                         </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </div>
+    
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة © 2024 - منصة الفعاليات الطبية</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- النافذة المنبثقة للتحذير من الرابط الخارجي -->
+    <div id="external-link-modal" class="modal-overlay">
+        <div class="modal-content">
+            <h3>تنبيه: مغادرة المنصة</h3>
+            <p>أنت على وشك مغادرة المنصة الطبية للوصول إلى موقع التسجيل الخاص بالمنظم. هل تريد المتابعة؟</p>
+            <div class="modal-actions">
+                <a href="#" class="btn" style="background:var(--bg-light); border: 1px solid var(--border-color);">إلغاء</a>
+                <a href="#" class="btn btn-primary">متابعة إلى الموقع الخارجي</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

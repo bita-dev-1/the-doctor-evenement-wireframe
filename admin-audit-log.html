@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>سجل التدقيق - وايرفريم المدير</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <a href="index.html" class="logo">[شعار المدير]</a>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="admin-dashboard.html"><span>📊</span><span>نظرة عامة</span></a></li>
+                    <li><a href="admin-review.html"><span>🔍</span><span>مراجعة الفعاليات</span></a></li>
+                    <li><a href="admin-manage-organizers.html"><span>👥</span><span>إدارة المنظمين</span></a></li>
+                    <li><a href="admin-audit-log.html" class="active"><span>🛡️</span><span>سجل التدقيق</span></a></li>
+                </ul>
+            </nav>
+            <div class="logout-link">
+                <nav class="sidebar-nav">
+                    <ul>
+                        <li><a href="login.html"><span>🚪</span><span>تسجيل الخروج</span></a></li>
+                    </ul>
+                </nav>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-header">
+                <h1>سجل التدقيق (Audit Log)</h1>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>المدير</th>
+                            <th>الإجراء</th>
+                            <th>التفاصيل</th>
+                            <th>التاريخ والوقت</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Admin User 1</td>
+                            <td><span class="status-badge status-approved">موافقة على فعالية</span></td>
+                            <td>المؤتمر السنوي لطب القلب</td>
+                            <td>2025-08-20 10:30:15</td>
+                        </tr>
+                        <tr>
+                            <td>Admin User 1</td>
+                            <td><span class="status-badge status-rejected">رفض فعالية</span></td>
+                            <td>يوم علمي حول السكري (السبب: الوصف غير مكتمل)</td>
+                            <td>2025-08-19 15:12:45</td>
+                        </tr>
+                        <tr>
+                            <td>Admin User 2</td>
+                            <td><span class="status-badge" style="background-color: var(--primary-blue);">موافقة على منظم</span></td>
+                            <td>الجمعية الجزائرية لطب القلب</td>
+                            <td>2025-08-18 09:05:00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
